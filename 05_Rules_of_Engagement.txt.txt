@@ -1,0 +1,92 @@
+RULES OF ENGAGEMENT
+
+My Local Cybersecurity Training Lab
+
+1. Purpose
+
+The purpose of this document is to define the rules and limitations for authorized cybersecurity testing of my personal local training environment.
+
+2. Authorized Target
+
+- Asset: My Local Cybersecurity Lab
+- Host: Personal Windows 10 computer
+- Application: local_lab.py
+- Address: 127.0.0.1
+- Port: 8000
+- Protocol: HTTP
+
+3. Authorization
+
+Testing is authorized only by the owner of this personal computer and locally created training application.
+
+This document does not grant permission to test any third-party system.
+
+4. Out-of-Scope Targets
+
+The following are strictly excluded:
+
+- Public websites and internet-facing servers
+- College networks and systems
+- RabTech Academy systems
+- Other people's computers and devices
+- Third-party applications and databases
+- Any system without separate written authorization
+
+5. Approved Testing Window
+
+Testing will be performed manually by the student on the personal computer.
+
+Start time: To be recorded before each session.
+End time: To be recorded after each session.
+
+Testing will take place only when the owner is available to supervise it.
+
+6. Permitted Activities
+
+- Inspecting the local application.
+- Reviewing the Python source code.
+- Sending basic requests to the local application.
+- Testing controlled synthetic inputs.
+- Recording observations and screenshots.
+
+7. Prohibited Activities
+
+- Testing external systems.
+- Destructive testing.
+- Accessing real personal or confidential data.
+- Malware installation.
+- Persistence or privilege escalation attempts.
+- Disrupting other users or networks.
+
+8. Evidence Handling
+
+- Screenshots and notes will be stored in the Task 2 submission folder.
+- Only synthetic training data will be used.
+- Evidence will not contain passwords or personal information.
+- Evidence will be shared only for internship assessment.
+
+9. Escalation Procedure
+
+If unexpected behaviour, errors, or possible security issues occur:
+
+1. Stop the test immediately.
+2. Record the observation.
+3. Save relevant screenshots.
+4. Review the issue before continuing.
+
+10. Stop Conditions
+
+Testing must stop immediately if:
+
+- The application becomes unstable.
+- Unexpected external network traffic is observed.
+- Personal information is exposed.
+- The activity moves outside the authorized scope.
+- The computer becomes unresponsive.
+
+11. Final Declaration
+
+All activities are restricted to the student's own local training environment. No external system is included in this authorization.
+
+Prepared by: Student / Lab Creator
+Date: 28 November 2026

@@ -1,0 +1,59 @@
+Data-Flow Diagram – Local Cybersecurity Lab
+
+1. System Components
+
+- User: Student operating the computer.
+- Browser: Google Chrome.
+- Web Server: Python HTTP server.
+- Application: local_lab.py.
+- Endpoint: 127.0.0.1:8000.
+
+2. Data Flow
+
+[Student / User]
+|
+| Opens local web address
+v
+[Google Chrome Browser]
+|
+| HTTP GET Request
+v
+[127.0.0.1:8000]
+|
+v
+[Python HTTP Server]
+|
+| Processes request
+v
+[local_lab.py]
+|
+| Returns HTML response
+v
+[Google Chrome Browser]
+|
+v
+[Student views the lab homepage]
+
+3. Trust Boundaries
+
+1. User-to-browser boundary: The student interacts with the browser.
+2. Browser-to-server boundary: HTTP requests are sent to the local server.
+3. Server-to-application boundary: The Python server executes the application code.
+
+4. Data Classification
+
+- Request data: HTTP GET request.
+- Response data: HTML homepage.
+- Application data: Training website content.
+- No real personal or confidential information is intentionally transmitted.
+
+5. Network Scope
+
+- Host address: 127.0.0.1
+- Port: 8000
+- Protocol: HTTP
+- External network access: Not authorized for testing.
+
+6. Security Note
+
+The application is intended for local cybersecurity training only. All testing must remain within the authorized local environment.

@@ -1,0 +1,71 @@
+TASK 02 – WRITTEN AUTHORIZATION
+
+PROJECT:
+Local Cybersecurity Training Lab
+
+STUDENT:
+Manoj Khannaa S.
+
+ORGANIZATION:
+RabTech Academy
+
+1. PURPOSE
+
+This document establishes the authorization
+and boundaries for cybersecurity testing
+performed in a locally controlled training lab.
+
+2. SYSTEM OWNER
+
+Owner: Student
+Environment: Personal Windows 10 computer
+Testing location: Local computer only
+
+3. AUTHORISED TARGETS
+
+- Locally created training web application.
+- Localhost (127.0.0.1).
+- Test files created specifically for this project.
+- Applications running locally for educational testing.
+
+4. OUT-OF-SCOPE TARGETS
+
+- Public websites.
+- College networks.
+- Other people's computers.
+- Third-party servers.
+- Personal accounts and private information.
+- Any system without explicit written permission.
+
+5. PERMITTED ACTIVITIES
+
+- Local application testing.
+- Security configuration review.
+- Controlled vulnerability demonstrations.
+- Documentation of security findings.
+
+6. PROHIBITED ACTIVITIES
+
+- Denial-of-service attacks.
+- Data destruction.
+- Accessing third-party information.
+- Malware deployment outside the isolated lab.
+- Unauthorised network scanning.
+
+7. STOP CONDITIONS
+
+Testing must stop immediately if:
+- Unexpected system disruption occurs.
+- Testing affects a system outside the approved scope.
+- Private information is accidentally exposed.
+
+8. AUTHORIZATION STATUS
+
+This document records the student's
+authorisation to test their own local lab.
+It does not grant permission to test
+RabTech Academy infrastructure or other systems.
+
+Student approval: __________________
+
+Date: __________________

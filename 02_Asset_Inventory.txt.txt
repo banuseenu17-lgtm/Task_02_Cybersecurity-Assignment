@@ -1,0 +1,50 @@
+Authorized Local Lab – Asset Inventory
+
+1. Lab Identification
+
+Lab Name: My Local Cybersecurity Lab
+Owner: Student / Lab Creator
+Environment: Personal Windows 10 computer
+Purpose: Cybersecurity learning and authorized testing
+Network Scope: Localhost only (127.0.0.1)
+Web Address: http://127.0.0.1:8000
+
+2. Asset Inventory
+
+Asset ID| Asset| Purpose| Environment
+LAB-01| Personal Windows 10 PC| Hosts the training lab| Local
+LAB-02| Python 3.13.14| Runs the local web server| Local
+LAB-03| local_lab.py| Training web application| Local
+LAB-04| Google Chrome| Accesses the training application| Local
+LAB-05| Localhost 127.0.0.1:8000| Web application endpoint| Local
+
+3. Identities
+
+- Lab owner: Student / Lab Creator
+- Application visitor: Local browser user
+- No external user accounts are configured.
+
+4. Data Classification
+
+- Public training content: Lab homepage information.
+- Internal configuration: Local application source code.
+- Sensitive personal data: Not intentionally collected or stored.
+- Test data: Synthetic data only.
+
+5. Trust Boundaries
+
+- The browser communicates with the Python server through localhost.
+- The application is intended to be accessible only from the same computer.
+- No external systems are authorized for testing.
+
+6. Attack Surfaces
+
+- HTTP service on local port 8000.
+- Python application source code.
+- Browser requests to the local web application.
+
+7. Testing Restrictions
+
+- Testing is restricted to the student's own local lab.
+- No public websites, college networks, or third-party systems.
+- No destructive testing or access to real personal data.

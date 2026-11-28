@@ -1,0 +1,48 @@
+STRIDE Threat Register – Local Cybersecurity Lab
+
+System Under Assessment
+
+Application: My Local Cybersecurity Lab
+Address: 127.0.0.1:8000
+Technology: Python HTTP Server
+Scope: Personal computer and local training application only.
+
+Threat Register
+
+ID| STRIDE Category| Possible Abuse Case| Risk| Recommended Mitigation
+T01| Spoofing| An unauthorized local user attempts to impersonate the lab user.| Medium| Restrict access to the local computer and introduce authentication if needed.
+T02| Tampering| Someone modifies the Python application source code without permission.| Medium| Restrict file permissions and maintain backups.
+T03| Repudiation| A user denies performing a testing action.| Low| Maintain appropriate activity logs.
+T04| Information Disclosure| Debug information or sensitive files become accessible.| Medium| Avoid storing personal information and protect configuration files.
+T05| Denial of Service| Excessive requests make the local application unavailable.| Medium| Limit request handling and stop the server when testing is complete.
+T06| Elevation of Privilege| An application flaw allows access beyond the intended permissions.| High| Apply least privilege and validate access controls.
+
+Risk Ranking
+
+High:
+
+- T06 – Elevation of Privilege
+
+Medium:
+
+- T01 – Spoofing
+- T02 – Tampering
+- T04 – Information Disclosure
+- T05 – Denial of Service
+
+Low:
+
+- T03 – Repudiation
+
+Priority Mitigations
+
+1. Keep the server bound to 127.0.0.1.
+2. Do not use real personal or confidential data.
+3. Protect the Python source file.
+4. Keep backups of the project.
+5. Use activity logs when testing.
+6. Stop the server if unexpected behaviour occurs.
+
+Assessment Limitation
+
+These are potential threats identified through planning. They have not yet been confirmed through vulnerability testing.
